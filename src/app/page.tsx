@@ -228,6 +228,29 @@ const writings = [
   },
 ];
 
+const featuredProjects = [
+  {
+    title: "KV-Cache Handoff Between Language Models",
+    href: "https://github.com/Rafaelhajjar/cis6200-kv-cache-handoff",
+    description: "Penn CIS 6200 research on passing a document’s KV cache between models for question answering.",
+  },
+  {
+    title: "LocalAudio",
+    href: "https://github.com/Rafaelhajjar/local-audio",
+    description: "Native macOS app for offline recording, transcription, and speaker matching. Development preview.",
+  },
+  {
+    title: "When Replay Increases Forgetting",
+    href: "https://github.com/Rafaelhajjar/research-harmful-replay",
+    description: "Continual learning study reproducing harmful replay in a toy setting across 32 numerical checks.",
+  },
+  {
+    title: "Personalized Glucose Forecasting with CGMacros",
+    href: "https://github.com/Rafaelhajjar/cgmacros-glucose-forecasting",
+    description: "Validation study comparing shared and personalized models for 60-minute glucose forecasts.",
+  },
+];
+
 const citations = [
   {
     title: "Agent Economics (The Agents Season, Episode 10)",
@@ -339,6 +362,20 @@ export default function Home() {
 
         <Section title="Projects">
            <ul style={{ listStyle: "none", paddingLeft: 0 }}>
+           {featuredProjects.map(({ title, href, description }) => (
+             <ListItem key={href}>
+               <Strong>
+                 <a
+                   href={href}
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   style={{ color: "#3a3631", textDecoration: "underline", textDecorationColor: "#7c6f5f" }}
+                 >
+                   {title}
+                 </a>
+               </Strong> | {description}
+             </ListItem>
+           ))}
            <ListItem>
              <Strong>
                <a 
