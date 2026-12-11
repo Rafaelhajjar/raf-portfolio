@@ -209,27 +209,69 @@ const Strong = ({ children }: { children: React.ReactNode }) => (
   <strong style={{ fontWeight: 600 }}>{children}</strong>
 );
 
-// Add future citations to this list.
+const writings = [
+  {
+    title: "What is inference cost? A complete business guide",
+    href: "https://ramp.com/blog/what-is-inference-cost",
+  },
+  {
+    title: "What drives unexpected AI token cost for businesses?",
+    href: "https://ramp.com/blog/what-drives-ai-token-cost-increases",
+  },
+  {
+    title: "How much do AI tokens cost businesses?",
+    href: "https://ramp.com/blog/ai-token-cost-for-businesses",
+  },
+  {
+    title: "How to reduce AI token costs",
+    href: "https://ramp.com/blog/how-to-reduce-ai-token-costs",
+  },
+];
+
 const citations = [
   {
     title: "Agent Economics (The Agents Season, Episode 10)",
     publication: "Linear Digressions",
     href: "https://lineardigressions.substack.com/p/agent-economics-the-agents-season",
-    note: "Cites my research on business AI token costs in the episode notes.",
   },
   {
     title: "Where the AI Money Goes",
     publication: "The Backbone",
     href: "https://www.thebackbone.ai/en/writing/where-the-ai-money-goes",
-    note: "Cites my research on AI spending and token costs.",
   },
   {
     title: "Anthropic beats OpenAI on business adoption",
     publication: "Ramp Economics Lab",
     href: "https://ramp.com/data/ai-index-may-2026",
-    note: "Credits my analysis of image-token costs.",
+  },
+  {
+    title: "A New Look at AI’s Impact on Jobs: Firm-Level AI Spending and Workforce Adjustment",
+    publication: "Ramp Economics Lab",
+    href: "https://ramp.com/data/ai-jobs-impact/paper",
   },
 ];
+
+function PublicationList({ entries }: { entries: { title: string; href: string; publication?: string }[] }) {
+  return (
+    <ul style={{ listStyle: "none", paddingLeft: 0 }}>
+      {entries.map(({ title, href, publication }) => (
+        <ListItem key={href}>
+          <Strong>
+            <a
+              href={href}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ color: "#3a3631", textDecoration: "underline", textDecorationColor: "#7c6f5f" }}
+            >
+              {title}
+            </a>
+          </Strong>
+          {publication && ` | ${publication}`}
+        </ListItem>
+      ))}
+    </ul>
+  );
+}
 
 export default function Home() {
   return (
@@ -402,24 +444,12 @@ export default function Home() {
           </ul>
         </Section>
 
+        <Section title="Writing">
+          <PublicationList entries={writings} />
+        </Section>
+
         <Section title="Citations">
-          <ul style={{ listStyle: "none", paddingLeft: 0 }}>
-            {citations.map((citation) => (
-              <ListItem key={citation.href} style={{ marginBottom: "1em" }}>
-                <Strong>
-                  <a
-                    href={citation.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    style={{ color: "#3a3631", textDecoration: "underline", textDecorationColor: "#7c6f5f" }}
-                  >
-                    {citation.title}
-                  </a>
-                </Strong> | {citation.publication}
-                <div style={{ color: "#6d655c" }}>{citation.note}</div>
-              </ListItem>
-            ))}
-          </ul>
+          <PublicationList entries={citations} />
         </Section>
 
         <Section title="What I'm reading">
