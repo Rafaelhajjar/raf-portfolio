@@ -139,7 +139,7 @@ function AgeCounter() {
   // the server and client renders identical, then the animation fills it in.
   const [age, setAge] = useState<number | null>(null);
   const raf = useRef<number | undefined>(undefined);
-  const lifeExpectancy = 85;
+  const lifeExpectancy = 89;
 
   useEffect(() => {
     const update = () => {
