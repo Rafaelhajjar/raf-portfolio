@@ -485,40 +485,6 @@ export default function Home() {
           <PublicationList entries={citations} />
         </Section>
 
-        <Section title="What I'm reading">
-          <div style={{ marginBottom: 16 }}>
-            <div style={{ fontWeight: 600, fontSize: 15, marginBottom: 8, color: "#3a3631" }}>📚 Interesting Reads</div>
-            <ul style={{ listStyle: "none", paddingLeft: 0 }}>
-              <ListItem><em>Moonwalking with Einstein</em> by Joshua Foer</ListItem>
-            </ul>
-          </div>
-          <div>
-            <div style={{ fontWeight: 600, fontSize: 15, marginBottom: 8, color: "#3a3631" }}>📄 Papers I am getting inspired by</div>
-            <ul style={{ listStyle: "none", paddingLeft: 0 }}>
-              <ListItem>
-                <a 
-                  href="https://arxiv.org/abs/2511.15038" 
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{ color: "#7c6f5f", textDecoration: "underline" }}
-                >
-                  Aligning Generative Music AI with Human Preferences
-                </a> | Herremans & Roy (2025)
-              </ListItem>
-              <ListItem>
-                <a 
-                  href="https://academic.oup.com/ectj/article/21/1/C1/5056401"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{ color: "#7c6f5f", textDecoration: "underline" }}
-                >
-                  Double/Debiased Machine Learning for Treatment and Structural Parameters
-                </a> | Chernozhukov et al. (2018)
-              </ListItem>
-            </ul>
-          </div>
-        </Section>
-
         <Section title="Contact">
           <p>Email: <a href="mailto:rhajjar@seas.upenn.edu" style={{ color: "#7c6f5f", textDecoration: "underline" }}>rhajjar@seas.upenn.edu</a></p>
         </Section>
