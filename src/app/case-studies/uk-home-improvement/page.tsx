@@ -8,7 +8,7 @@ export default function UKHomeImprovementCaseStudy() {
       style={{
         minHeight: "100vh",
         width: "100vw",
-        background: "#f7f3ee",
+        background: "var(--sepia-background)",
         display: "flex",
         flexDirection: "column",
         alignItems: "center",

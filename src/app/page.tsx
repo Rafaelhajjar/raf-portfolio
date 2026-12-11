@@ -298,7 +298,7 @@ export default function Home() {
       style={{
         minHeight: "100vh",
         minWidth: "100vw",
-        background: "#f7f3ee",
+        background: "var(--sepia-background)",
         display: "flex",
         alignItems: "flex-start",
         justifyContent: "center",
