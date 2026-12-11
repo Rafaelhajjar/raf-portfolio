@@ -232,22 +232,18 @@ const featuredProjects = [
   {
     title: "KV-Cache Handoff Between Language Models",
     href: "https://github.com/Rafaelhajjar/cis6200-kv-cache-handoff",
-    description: "Penn CIS 6200 research on passing a document’s KV cache between models for question answering.",
   },
   {
     title: "LocalAudio",
     href: "https://github.com/Rafaelhajjar/local-audio",
-    description: "Native macOS app for offline recording, transcription, and speaker matching. Development preview.",
   },
   {
     title: "When Replay Increases Forgetting",
     href: "https://github.com/Rafaelhajjar/research-harmful-replay",
-    description: "Continual learning study reproducing harmful replay in a toy setting across 32 numerical checks.",
   },
   {
     title: "Personalized Glucose Forecasting with CGMacros",
     href: "https://github.com/Rafaelhajjar/cgmacros-glucose-forecasting",
-    description: "Validation study comparing shared and personalized models for 60-minute glucose forecasts.",
   },
 ];
 
@@ -362,7 +358,7 @@ export default function Home() {
 
         <Section title="Projects">
            <ul style={{ listStyle: "none", paddingLeft: 0 }}>
-           {featuredProjects.map(({ title, href, description }) => (
+           {featuredProjects.map(({ title, href }) => (
              <ListItem key={href}>
                <Strong>
                  <a
@@ -373,7 +369,7 @@ export default function Home() {
                  >
                    {title}
                  </a>
-               </Strong> | {description}
+               </Strong> | Independent undergraduate research (2026)
              </ListItem>
            ))}
            <ListItem>
